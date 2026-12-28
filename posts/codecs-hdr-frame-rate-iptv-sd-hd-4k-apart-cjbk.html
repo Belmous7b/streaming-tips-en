@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codecs, HDR and Frame Rate: What Really Sets IPTV SD, HD and 4K Apart</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 2rem; margin-bottom: 1rem; color: #1a1a2e; }
+    h2 { font-size: 1.4rem; margin-top: 2rem; margin-bottom: 0.5rem; color: #1a1a2e; }
+    p { margin-bottom: 1rem; }
+    ul, ol { margin: 1rem 0 1rem 2rem; }
+    a { color: #0066cc; }
+    .back { margin-bottom: 2rem; }
+    .back a { color: #666; font-size: 0.9rem; }
+    footer { margin-top: 3rem; color: #999; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back to blog</a></div>
+  <article>
+    <h1>Codecs, HDR and Frame Rate: What Really Sets IPTV SD, HD and 4K Apart</h1>
+    <p>Two channels both labelled "HD" can look nothing alike. One is crisp and smooth during a fast football match, and the other smears every time the camera pans. The pixel count isn't the cause. The difference comes from the parts of the signal most channel lists never mention: the codec that compresses the video, the frame rate it runs at, whether it carries HDR, and how your TV handles whatever reaches it. This guide covers those hidden factors so you can work out what SD, HD and 4K will really look like in your living room.</p>
+
+<h2>A Quick Refresher: What the Labels Actually Mean</h2>
+<p>Before getting into the hidden factors, here are the basics. The three common tiers in IPTV are:</p>
+<ul>
+<li><strong>SD (Standard Definition):</strong> usually 720×576 in former PAL regions or 720×480 in former NTSC regions. Older content is often 4:3 and gets stretched or pillarboxed on a widescreen TV.</li>
+<li><strong>HD:</strong> covers both 1280×720 (720p) and 1920×1080 (1080i or 1080p). Many broadcasters still send 1080i or 720p. Full 1080p is less common for live channels than most viewers expect.</li>
+<li><strong>4K / UHD:</strong> 3840×2160, four times the pixels of 1080p. True 4K live channels are rare. They mostly carry major sports, nature content and selected films.</li>
+</ul>
+<p>These numbers only tell you how big the canvas is. They say nothing about what's painted on it.</p>
+
+<h2>The Codec: The Quiet Factor Behind Every Stream</h2>
+<p>Raw video is far too large to stream, so every IPTV channel is compressed with a codec. Which codec a channel uses has a big effect on how much detail survives the trip to your screen.</p>
+<h3>H.264 (AVC)</h3>
+<p>H.264 is the workhorse. Almost every device decodes it, including old set-top boxes, budget sticks and smart TVs that are ten years old. It handles SD and HD well. Pushing it to 4K, though, takes a lot of bandwidth to look good.</p>
+<h3>H.265 (HEVC)</h3>
+<p>HEVC compresses more efficiently than H.264, so it can deliver similar quality with less data. That's why most 4K and HDR streams use it. The catch is hardware support: some older devices either can't decode it or decode it in software, which causes stuttering and dropped frames.</p>
+<h3>AV1 and What Comes Next</h3>
+<p>AV1 is royalty-free and more efficient again, and it's showing up on newer TVs and streaming devices. Live IPTV support is still limited. Even so, it's worth checking whether your next device decodes AV1 in hardware so it stays useful for longer.</p>
+<p><em>Practical tip:</em> if a 4K channel stutters while HD channels play fine, your device may not be decoding HEVC in hardware. Most player apps have a stats or info overlay that shows the codec and whether hardware acceleration is active.</p>
+
+<h2>Frame Rate and HDR: The Upgrades You Can Feel</h2>
+<p>A lot of viewers rate a smooth 50 or 60 frames-per-second 1080p sports feed above a 4K stream running at 25 or 30fps. Motion clarity matters a great deal for live content. Ball tracking, fast pans and on-screen tickers all look better at higher frame rates. Interlaced formats such as 1080i also depend on your device's deinterlacer, and a weak one leaves jagged edges on moving objects.</p>
+<p><strong>HDR (High Dynamic Range)</strong> is the other upgrade that changes the picture in a way you notice. It extends the range between the darkest and brightest parts of the image and usually comes with a wider colour gamut. The formats you're most likely to see are:</p>
+<ul>
+<li><strong>HLG:</strong> designed for live broadcasting and works on both HDR and SDR screens, which makes it common on 4K sports channels.</li>
+<li><strong>HDR10:</strong> the baseline HDR format, widely supported on 4K TVs.</li>
+<li><strong>Dolby Vision and HDR10+:</strong> use dynamic metadata to adjust scene by scene. You'll find them more often in on-demand libraries than in live channels.</li>
+</ul>
+<p>A 4K stream without HDR can actually look flatter than you'd expect. A well-graded HDR picture, even at a modest bitrate, often comes across as the bigger step up from HD.</p>
+
+<h2>Your TV Finishes the Job: Upscaling and Picture Settings</h2>
+<p>Every pixel your screen shows has gone through its processor. When an SD channel plays on a 4K panel, the TV has to invent most of the image, and how good the result looks depends heavily on the upscaler. Mid-range and premium TVs usually do this far better than budget models or cheap streaming sticks, which sometimes take over the scaling step themselves.</p>
+<p>To get the most out of each tier, try these adjustments:</p>
+<ol>
+<li><strong>Set your streaming device's output to match the TV.</strong> If the TV upscales better than the box, set the box to native or "match content" resolution and let the TV do the work.</li>
+<li><strong>Enable frame-rate matching</strong> if your device supports it. This prevents judder when 50fps content is played through a 60Hz output.</li>
+<li><strong>Turn down heavy sharpening and noise reduction</strong> on SD channels. They can exaggerate compression artefacts rather than hide them.</li>
+<li><strong>Use a calibrated picture mode</strong> such as Filmmaker, Cinema or Calibrated in place of Vivid. Use motion smoothing sparingly, and mainly for sports.</li>
+<li><strong>Check HDR handshake settings.</strong> Some TVs need "enhanced" HDMI input formats switched on for each port before they'll accept HDR.</li>
+</ol>
+
+<h2>Choosing a Provider With Quality in Mind</h2>
+<p>Once you know these factors, channel lists look different. Look past the "4K" badge and ask better questions. Which codec does the provider use? Do sports channels run at 50 or 60fps? Is HDR offered, and in which format? Does the service give you several quality options per channel so you can pick the one your connection and device handle best?</p>
+<p>A provider that publishes clear stream details and lets you test before you commit makes all of this much easier. If you're comparing options, <a href="https://serviceiptv.tvip.dpdns.org">Service IPTV</a> is worth a look as a starting point: open a few SD, HD and 4K channels on your own setup and use your player's info overlay to see exactly what's being delivered.</p>
+<p>Whichever service you pick, test on the device you'll actually watch on. A stream that looks great on a new 4K TV with HEVC support may disappoint on an older stick in the bedroom.</p>
+
+<h2>The Bottom Line</h2>
+<p>SD, HD and 4K describe the size of the picture, not how good it is. How a stream actually looks comes down to the codec, the frame rate, whether it uses HDR, and how well your TV finishes the job. Get those right and a solid 1080p channel can beat a weak 4K one, and a good 4K HDR feed will look much better than anything else you watch. Check what's really inside each stream and tune your device to match.</p>
+  </article>
+  <footer>Published 2026-12-28</footer>
+</body>
+</html>
